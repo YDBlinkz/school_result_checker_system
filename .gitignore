@@ -1,0 +1,84 @@
+# PHP
+*.log
+*.tmp
+*.cache
+
+# Database Configuration (Security)
+config/database.php
+config.php
+
+# Environment files
+.env
+.env.local
+.env.production
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Logs
+logs/
+*.log
+error.log
+access.log
+
+# Temporary files
+tmp/
+temp/
+cache/
+
+# Uploads (if any)
+uploads/
+files/
+
+# Backup files
+*.bak
+*.backup
+*.sql.bak
+
+# Node modules (if using any build tools)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Composer (if using)
+vendor/
+composer.lock
+
+# Session files
+sessions/
+
+# Development files
+test/
+tests/
+phpunit.xml
+.phpunit.result.cache
+
+# Documentation build files
+docs/_build/
+
+# Local configuration overrides
+local_config.php
+development_config.php
+
+# Database dumps (exclude from repo)
+*.sql.gz
+database_backup_*.sql
+
+# Sensitive files
+admin_credentials.txt
+passwords.txt
+secrets.txt
