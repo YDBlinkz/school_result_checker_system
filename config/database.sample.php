@@ -40,13 +40,13 @@ class Database {
         try {
             $dsn = "mysql:host=" . $this->host . ";dbname=" . $this->db_name . ";charset=" . $this->charset;
             $options = [
-                PDO::ATTR_ERRMODE => PDO::ERRMODE_EXCEPTION,
-                PDO::ATTR_DEFAULT_FETCH_MODE => PDO::FETCH_ASSOC,
-                PDO::ATTR_EMULATE_PREPARES => false,
+                \PDO::ATTR_ERRMODE => \PDO::ERRMODE_EXCEPTION,
+                \PDO::ATTR_DEFAULT_FETCH_MODE => \PDO::FETCH_ASSOC,
+                \PDO::ATTR_EMULATE_PREPARES => false,
             ];
-            
-            $this->conn = new PDO($dsn, $this->username, $this->password, $options);
-        } catch(PDOException $e) {
+
+            $this->conn = new \PDO($dsn, $this->username, $this->password, $options);
+        } catch(\PDOException $e) {
             echo "Connection Error: " . $e->getMessage();
             die();
         }
@@ -62,7 +62,7 @@ class Database {
         try {
             $stmt = $this->conn->query("SELECT 1");
             return true;
-        } catch(PDOException $e) {
+        } catch(\PDOException $e) {
             return false;
         }
     }
